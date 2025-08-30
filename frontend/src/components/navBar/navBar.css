@@ -1,0 +1,72 @@
+.navbar {
+    background: linear-gradient(45deg, #ff00000f, #ff000000) !important;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: padding 0.3s ease, height 0.3s ease;
+    z-index: 1000;
+}
+
+.navbar .nav-link:hover {
+    background-color: rgba(254, 0, 0, 0.149);
+    color: var(--primary-color) !important;
+    border-radius: 9999px;
+}
+
+.navbar .nav-link.active {
+    background-color:var(--primary-color);
+    color: white !important;
+    border-radius: 9999px;
+}
+
+.logo.small {
+    width: 50px;
+    transition: width 0.3s ease;
+}
+
+.nav-logo {
+    display: inline-block;
+    position: relative;
+    font-size: 2rem;
+    animation: carMove 4s infinite alternate ease-in-out;
+}
+
+.nav-logo::after {
+    content: "💨";
+    position: absolute;
+    left: -40px;
+    top: 0;
+    opacity: 0.5;
+    transform: scaleX(-1);
+    animation: smokeAnim 4s infinite alternate ease-in-out;
+}
+
+@keyframes carMove {
+    0% {
+        transform: translateX(0);
+    }
+
+    50% {
+        transform: translateX(80px);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+
+}
+
+@keyframes smokeAnim {
+    0% {
+        opacity: 0;
+        transform: scaleX(-1) translateX(0) scale(1);
+    }
+
+    50% {
+        opacity: 0.5;
+        transform: scaleX(-1) translateX(-10px) scale(1.2);
+    }
+
+    100% {
+        opacity: 0;
+        transform: scaleX(-1) translateX(-20px) scale(1);
+    }
+}

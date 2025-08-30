@@ -1,0 +1,100 @@
+.row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.project-card {
+    cursor: pointer;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border: 2px solid #fe0000;
+    border-radius: 20px;
+    padding: 20px;
+    background: linear-gradient(135deg, #1a1a1a, #000000);
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease-in-out;
+}
+
+.project-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -50%;
+    width: 200%;
+    height: 5px;
+    background: linear-gradient(90deg, #fe0000, #fff, #fe0000);
+    animation: moveStripe 2s linear infinite;
+}
+
+@keyframes moveStripe {
+    0% {
+        left: -50%;
+    }
+
+    100% {
+        left: 100%;
+    }
+}
+
+.project-card:hover {
+    box-shadow: 0 0 20px rgba(254, 0, 0, 0.8), 0 0 40px rgba(254, 0, 0, 0.6);
+    transform: scale(1.07) rotate(-1deg);
+}
+
+.project-card h3 {
+    color: #fe0000;
+    font-weight: bold;
+    font-style: italic;
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.project-card p {
+    color: #ccc;
+    font-size: 0.95rem;
+}
+
+.project-card strong {
+    color: #fff;
+    font-weight: bold;
+}
+
+.my-projects-title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: var(--primary-color);
+    letter-spacing: 2px;
+    font-style: italic;
+    position: relative;
+    display: block;
+    padding-bottom: 10px;
+}
+
+.my-projects-title::after {
+    content: "";
+    position: absolute;
+    left: 20%;
+    bottom: 0;
+    width: 60%;
+    height: 4px;
+    background: linear-gradient(90deg, var(--primary-color), #fff, var(--primary-color));
+    border-radius: 2px;
+    animation: racingLine 2s linear infinite;
+}
+
+@keyframes racingLine {
+    0% {
+        background-position: 0 0;
+    }
+
+    100% {
+        background-position: 200% 0;
+    }
+}

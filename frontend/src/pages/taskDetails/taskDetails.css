@@ -1,0 +1,22 @@
+.task-details-card {
+    border: 2px solid var(--primary-color);
+    border-radius: 20px;
+    padding: 32px;
+    background: linear-gradient(135deg, #1a1a1a, #000);
+    color: white;
+    box-shadow: 0 0 12px rgba(254, 0, 0, 0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.task-details-card h1 {
+    font-weight: bold;
+    font-style: italic;
+    color: var(--primary-color);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.task-details-card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 20px rgba(254, 0, 0, 0.5);
+}

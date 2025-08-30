@@ -1,0 +1,60 @@
+.project-details-card {
+    border: 2px solid var(--primary-color);
+    border-radius: 20px;
+    padding: 32px;
+    background: linear-gradient(135deg, #1a1a1a, #000);
+    color: white;
+    box-shadow: 0 0 12px rgba(254, 0, 0, 0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-details-card h1 {
+    font-weight: bold;
+    font-style: italic;
+    color: var(--primary-color);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.project-details-card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 20px rgba(254, 0, 0, 0.5);
+}
+
+h3 {
+    font-weight: bold;
+    font-style: italic;
+    color: var(--primary-color);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.task-card {
+    border: 2px solid var(--primary-color);
+    border-radius: 16px;
+    padding: 20px;
+    background: linear-gradient(145deg, #1a1a1a, #000);
+    color: white;
+    transition: box-shadow 0.3s, transform 0.3s;
+    height: 100%;
+}
+
+.task-card h4 {
+    color: var(--primary-color);
+    font-weight: bold;
+    font-style: italic;
+    margin-bottom: 12px;
+}
+
+.task-card:hover {
+    box-shadow: 0 0 15px rgba(254, 0, 0, 0.6);
+    cursor: pointer;
+    transform: scale(1.05);
+}
+
+.task-card .text-success,
+.task-card .text-danger,
+.task-card .text-primary {
+    font-weight: bold;
+    font-style: italic;
+}
